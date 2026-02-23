@@ -85,7 +85,7 @@ body {
 
 .logo {
     font-size: 2.5rem;
-    justify-self: start;
+    justify-self: center;
 }
 
 .header-right {
@@ -197,5 +197,14 @@ body {
     .box-purple:nth-child(1),
     .box-purple:nth-child(2) {
         display: none;
+    }
+
+    .box[data-mobile-label] {
+        font-size: 0;
+    }
+
+    .box[data-mobile-label]::after {
+        content: attr(data-mobile-label);
+        font-size: 1.5rem;
     }
 }

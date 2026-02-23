@@ -1,24 +1,24 @@
 <!DOCTYPE html>
 <html lang="cs">
-    <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RWD Layout </title>
-<link rel="stylesheet" href="style.css">
+    <title>RWD Layout</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
     <div class="header-container">
-        <div class="header-left desktop-only">Head</div>
+        <div class="header-left desktop-only">Hlavicka</div>
         <div class="logo">Logo</div>
         <div class="header-right">
             <div class="nav-desktop desktop-only">
-                <div class="nav-input">navigation</div>
-                <button class="nav-btn">🔍</button>
+                <div class="nav-input">Navigace</div>
+                <button class="nav-btn" aria-label="Hledat">&#128269;</button>
             </div>
-            <div class="nav-mobile mobile-tablet-only">
-                <div class="hamburger">≡</div>
+            <div class="nav-mobile mobile-tablet-only" aria-label="Menu">
+                <div class="hamburger">&#8801;</div>
             </div>
         </div>
     </div>
@@ -35,14 +35,14 @@
         </div>
 
         <div class="grid-row orange-row">
-            <div class="box box-orange">Box 1</div>
-            <div class="box box-orange">Box 2</div>
-            <div class="box box-orange">Box 3</div>
+            <div class="box box-orange" data-mobile-label="Box 2">Box 1</div>
+            <div class="box box-orange" data-mobile-label="Box 3">Box 2</div>
+            <div class="box box-orange" data-mobile-label="Box 4">Box 3</div>
         </div>
 
         <div class="grid-row red-row">
-            <div class="box box-red">Box 1 <span class="dot"></span></div>
-            <div class="box box-red">Box 2 <span class="dot"></span></div>
+            <div class="box box-red" data-mobile-label="Box 3">Box 1 <span class="dot"></span></div>
+            <div class="box box-red" data-mobile-label="Box 4">Box 2 <span class="dot"></span></div>
         </div>
 
     </main>
@@ -54,7 +54,7 @@
 
 <footer class="site-footer">
     <div class="container footer-container">
-        <div class="footer-left desktop-only">footer</div>
+        <div class="footer-left desktop-only">Paticka</div>
         <div class="footer-boxes">
             <div class="box box-purple">Box 1</div>
             <div class="box box-purple">Box 2</div>
